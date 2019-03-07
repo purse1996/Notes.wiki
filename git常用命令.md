@@ -83,3 +83,11 @@ git tag -d <tagname>        # 删除标签
 ```
 $ git config --global alias.ci commit    # git commit 就等价于 git ci
 ```
+### Git分支
+Git分支模型是Git中最重要的特性之一了。先介绍一下Git保存数据过程：
+在进行提交操作时，Git 会保存一个提交对象（commit object）。该提交对象会包含一个**指向暂存内容快照的指针**，包含了作者的姓
+名和邮箱、提交时输入的信息以及**指向它的父对象的指针**。
+
+Git 的分支，其实本质上仅仅是指向提交对象的可变指针。 Git 的默认分支名字是 master。 在多次提交操作之
+后，你其实已经有一个指向最后那个提交对象的 master 分支，或者说master指针。
+
