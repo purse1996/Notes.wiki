@@ -153,7 +153,7 @@ git push (remote) (branch)  # 把本地branch分支推送到remote分支中
 git checkout master
 git merge experiment
 ```
-![](https://raw.githubusercontent.com/wiki/purse1996/Notes/5.PNG)
+![](https://raw.githubusercontent.com/wiki/purse1996/Notes/6.PNG)
 
 
 采用变基后
@@ -161,4 +161,4 @@ git merge experiment
 git checkout experiment
 git rebase master
 ```
-![](https://raw.githubusercontent.com/wiki/purse1996/Notes/6.PNG)
+![](https://raw.githubusercontent.com/wiki/purse1996/Notes/5.PNG)
