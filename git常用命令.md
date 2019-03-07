@@ -89,5 +89,24 @@ Git分支模型是Git中最重要的特性之一了。先介绍一下Git保存�
 名和邮箱、提交时输入的信息以及**指向它的父对象的指针**。
 
 Git 的分支，其实本质上仅仅是指向提交对象的可变指针。 Git 的默认分支名字是 master。 在多次提交操作之
-后，你其实已经有一个指向最后那个提交对象的 master 分支，或者说master指针。
+后，你其实已经有一个指向最后那个提交对象的 master 分支，或者说master指针。下图代表了一个仓库的提交过程：A----->B----->C，其中master代表当前分支的指针，HEAD代表当前仓库指向的分支，下面会进一步解释
 ![Git提交过程](https://raw.githubusercontent.com/wiki/purse1996/Notes/1.PNG)
+
+1. 创建新的分支
+```
+git branch testing
+```
+此时只创建了分支，所以HEAD指针仍指向master
+```
+git log --oneline --decorate    # 查看分支指向的对象
+```
+2. 分支切换
+```
+git checkout testing
+```
+举个例子说明使用分支的好处是:假设master分支是你最重要分支，其中代码是经过测试稳定的，当你在想要开辟新的功能，你就可以新创建一个分支，在该分支进行修改并提交，当前分支的操作不会影响master分支，你可以随时切换回去，直到在该分支测试功能稳定后合并到maste分支；
+
+查看你的提交历史、各个分支的指向以及项目的分支分叉情况
+```
+$ git log --oneline --decorate --graph --all 
+```
