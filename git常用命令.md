@@ -7,4 +7,8 @@ Git项目三种状态**已提交(committed)、已修改(modified)和已暂存(st
 *  暂存文件,将文件的快照放入暂存区域。
 *  提交更新,找到暂存区域的文件,将快照永久性存储到 Git 仓库目录
 ### Git基础命令
-
+1. 配置用户信息
+```
+$ git config --global user.name "John Doe"
+$ git config --global user.email johndoe@example.com
+```
