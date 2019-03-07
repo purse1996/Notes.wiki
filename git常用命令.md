@@ -90,4 +90,4 @@ Git分支模型是Git中最重要的特性之一了。先介绍一下Git保存�
 
 Git 的分支，其实本质上仅仅是指向提交对象的可变指针。 Git 的默认分支名字是 master。 在多次提交操作之
 后，你其实已经有一个指向最后那个提交对象的 master 分支，或者说master指针。
-
+![Git提交过程](https://raw.githubusercontent.com/wiki/purse1996/notes/1.png)
