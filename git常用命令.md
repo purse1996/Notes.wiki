@@ -110,3 +110,40 @@ git checkout testing
 ```
 $ git log --oneline --decorate --graph --all 
 ```
+3. 分支建立与合并
+```
+git checkout -b testing       # 分支建立和分支合并
+
+### 合并testing分支到master上，实际上相当于移动maste指针指向testing指针指向的位置
+git checkout master
+git merge testing
+
+### 删除testing分支
+git branch -d testing        
+
+### 冲突解决， 所谓冲突解决即如果在两个分支同时对某个文件进行了修改，就无法直接合并这两个分支，需要手动选择一个版本
+
+### 查看所有分支
+git branch              # 查看所有分支
+git branch --merged     # 查看已经合并分支
+git branch --no-merged  # 查看还未合并的分支
+```
+4. 远程分支。 
+```
+git remote show (remote)    # 获取远程分支的信息
+
+### 远程分支的名字为(remote)/(branch)，默认的remote为origin
+git clone -o (remote_name)      # 手动修改remote的名字
+
+git fetch origin            # 拷贝远程服务器中本地没有的内容，更新本地数据库
+git push (remote) (branch)  # 把本地branch分支推送到remote分支中                                                                                                                                      
+```
+5. 变基, 变基操作其实和分支合并的功能是相同的。
+```
+git checkout master
+git merge experiment
+```
+```
+git checkout experiment
+git rebase master
+```
