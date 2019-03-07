@@ -12,3 +12,51 @@ Git项目三种状态**已提交(committed)、已修改(modified)和已暂存(st
 $ git config --global user.name "John Doe"
 $ git config --global user.email johndoe@example.com
 ```
+2. 建立仓库，最常用命
+```
+$ git init                 # 初始化仓库
+$ git add file             # 添加文件到暂存区
+$ git commit -m 'initial project version'   # 把暂存区的文件提交到仓库，' '内是注释
+``` 
+3. 查看仓库内文件状态
+```
+$ git status      
+```
+工作目录下的每一个文件都不外乎这两种状态:**已跟踪或未跟踪。** 已跟踪的文件是指那些被纳入了
+版本控制的文件,在上一次快照中有它们的记录,在工作一段时间后,它们的状态可能处于**未修改,已修改或已**
+**放入暂存区。** 工作目录中除已跟踪文件以外的所有其它文件都属于未跟踪文件,它们既不存在于上次快照的记
+录中,也没有放入暂存区。
+4. 忽略文件
+一般我们总会有些文件无需纳入 Git 的管理,也不希望它们总出现在未跟踪文件列表。 通常都是些自动生成的文
+件,比如日志文件,或者编译过程中创建的临时文件等。 在这种情况下,我们可以创建一个名为 .gitignore
+的文件,列出要忽略的文件模式。
+
+一个很好的库，包含了很多种项目和语言:https://github.com/github/gitignore
+5. 查看已暂存和未暂存修改
+```
+git diff             # 查看尚未暂存的文件更新了哪些部分
+git diff --staged    # 查看已暂存的还未提交的文件更新了哪些部分
+```
+6. 移除文件
+```
+# 1）在仓库取消跟踪并删除该文件
+git rm file
+# 2) 在仓库取消跟踪该文件但不删除
+git rm --cached file
+```
+7. 文件改名
+```
+git mv file_from file_to
+```
+8. 查看提交历史
+```
+git log         # 详细列出提交时间和提交说明等等等信息
+git log -p      # 显示每次提交内容的差异
+git log --stat  # 每次提交简略的统计信息
+```
+9. 撤销操作
+```
+git reset HEAD file   # 取消暂存
+git checkout -- file  # 撤销对文件的修改
+```
+10. 远程仓库使用
