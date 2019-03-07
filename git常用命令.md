@@ -100,11 +100,14 @@ git branch testing
 ```
 git log --oneline --decorate    # 查看分支指向的对象
 ```
-2. 分支切换
+2. 分支切换：举个例子说明使用分支的好处是:假设master分支是你最重要分支，其中代码是经过测试稳定的，当你在想要开辟新的功能，你就可以新创建一个分支，在该分支进行修改并提交，当前分支的操作不会影响master分支，你可以随时切换回去，直到在该分支测试功能稳定后合并到maste分支；
+分支切换前
+![](https://raw.githubusercontent.com/wiki/purse1996/Notes/2.PNG)
 ```
 git checkout testing
 ```
-举个例子说明使用分支的好处是:假设master分支是你最重要分支，其中代码是经过测试稳定的，当你在想要开辟新的功能，你就可以新创建一个分支，在该分支进行修改并提交，当前分支的操作不会影响master分支，你可以随时切换回去，直到在该分支测试功能稳定后合并到maste分支；
+分支切换后
+![](https://raw.githubusercontent.com/wiki/purse1996/Notes/3.PNG)
 
 查看你的提交历史、各个分支的指向以及项目的分支分叉情况
 ```
@@ -128,7 +131,8 @@ git branch              # 查看所有分支
 git branch --merged     # 查看已经合并分支
 git branch --no-merged  # 查看还未合并的分支
 ```
-4. 远程分支。 
+4. 远程分支。从远程clone到本地后，默认存在两个分支一个是(remote)/(branch)，一个是(branch)
+![](https://raw.githubusercontent.com/wiki/purse1996/Notes/7.PNG)
 ```
 git remote show (remote)    # 获取远程分支的信息
 
@@ -139,11 +143,20 @@ git fetch origin            # 拷贝远程服务器中本地没有的内容，�
 git push (remote) (branch)  # 把本地branch分支推送到remote分支中                                                                                                                                      
 ```
 5. 变基, 变基操作其实和分支合并的功能是相同的。
+对于这样的分支：
+![](https://raw.githubusercontent.com/wiki/purse1996/Notes/4.PNG)
+
 ```
 git checkout master
 git merge experiment
 ```
+采用分支合并后：
+![](https://raw.githubusercontent.com/wiki/purse1996/Notes/5.PNG)
+
+
 ```
 git checkout experiment
 git rebase master
 ```
+采用变基后
+![](https://raw.githubusercontent.com/wiki/purse1996/Notes/6.PNG)
