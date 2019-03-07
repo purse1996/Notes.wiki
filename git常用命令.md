@@ -12,7 +12,7 @@ Git项目三种状态**已提交(committed)、已修改(modified)和已暂存(st
 $ git config --global user.name "John Doe"
 $ git config --global user.email johndoe@example.com
 ```
-2. 建立仓库，最常用命
+2. 建立仓库，最常用命令
 ```
 $ git init                 # 初始化仓库
 $ git add file             # 添加文件到暂存区
@@ -53,6 +53,7 @@ git mv file_from file_to
 git log         # 详细列出提交时间和提交说明等等等信息
 git log -p      # 显示每次提交内容的差异
 git log --stat  # 每次提交简略的统计信息
+git log --pretty=oneline # 将每次提交放在一行当中显示
 ```
 9. 撤销操作
 ```
@@ -60,3 +61,22 @@ git reset HEAD file   # 取消暂存
 git checkout -- file  # 撤销对文件的修改
 ```
 10. 远程仓库使用
+```
+git clone https://github.com/schacon/ticgit  # 克隆远程仓库到本地
+git remote -v       # 显示需要读写远程仓库使用的 Git 保存的简写与其对应的 URL
+git fetch [remote-name]  #从远程仓库拉取所有你还没有的数据
+git push [remote-name] [branch-name] # 把本地[branch-name]推送到[remote-name]
+git remote show origin  # 看某一个远程仓库的更多信息
+```
+11. 打标签
+```
+git tag          # 列出标签
+git tag <tagname> # 轻量标签
+git tag -a <tagname> -m 'my version 1.4'  # 附注标签， ' '内是标签信息
+git push origin <tagname>   # 需要显式把本地标签推送到共享服务器上
+git tag -d <tagname>        # 删除标签
+```
+12. 别名
+```
+$ git config --global alias.ci commit    # git commit 就等价于 git ci
+```
