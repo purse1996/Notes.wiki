@@ -66,6 +66,7 @@ git checkout -- file  # 撤销对文件的修改
 10. 远程仓库使用
 ```
 git clone https://github.com/schacon/ticgit  # 克隆远程仓库到本地
+git remote add origin https://github.com/purse1996/multiThreads.git # 链接远程库
 git remote -v       # 显示需要读写远程仓库使用的 Git 保存的简写与其对应的 URL
 git fetch [remote-name]  #从远程仓库拉取所有你还没有的数据
 git push [remote-name] [branch-name] # 把本地[branch-name]推送到[remote-name]
