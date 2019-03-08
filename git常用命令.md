@@ -70,6 +70,7 @@ git remote -v       # 显示需要读写远程仓库使用的 Git 保存的简�
 git fetch [remote-name]  #从远程仓库拉取所有你还没有的数据
 git push [remote-name] [branch-name] # 把本地[branch-name]推送到[remote-name]
 git remote show origin  # 看某一个远程仓库的更多信息
+git pull     # git fetch 和 git merge 命令的组合体
 ```
 11. 打标签
 ```
@@ -82,6 +83,16 @@ git tag -d <tagname>        # 删除标签
 12. 别名
 ```
 $ git config --global alias.ci commit    # git commit 就等价于 git ci
+```
+13. 版本回退
+```
+git reset --hard HEAD^          # master指针回退到上一个提交的对象，HEAD^^回退到上面第二个，以此类推
+git reset --hard <commit-id>    # master指针回退到commit-id处提交的队形，可以由git log查看提交历史
+```
+14. 可视化
+```
+gitk --all     # 查看提交历史
+git gui        # 用来制作提交的工具
 ```
 ### Git分支
 Git分支模型是Git中最重要的特性之一了。先介绍一下Git保存数据过程：
