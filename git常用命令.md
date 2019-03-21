@@ -96,6 +96,12 @@ git reset --hard <commit-id>    # master指针回退到commit-id处提交的队�
 gitk --all     # 查看提交历史
 git gui        # 用来制作提交的工具
 ```
+15. 更新.gitignore file
+```
+git rm -r --cached .//清空缓存
+git add .//重新提交
+git commit -m "update .gitignore"
+```
 ### Git分支
 Git分支模型是Git中最重要的特性之一了。先介绍一下Git保存数据过程：
 在进行提交操作时，Git 会保存一个提交对象（commit object）。该提交对象会包含一个**指向暂存内容快照的指针**，包含了作者的姓
