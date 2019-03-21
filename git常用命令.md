@@ -72,6 +72,7 @@ git fetch [remote-name]  #从远程仓库拉取所有你还没有的数据
 git push [remote-name] [branch-name] # 把本地[branch-name]推送到[remote-name]
 git remote show origin  # 看某一个远程仓库的更多信息
 git pull     # git fetch 和 git merge 命令的组合体
+git push -u origin master -f  # 强制使用本地库,覆盖远程库
 ```
 11. 打标签
 ```
