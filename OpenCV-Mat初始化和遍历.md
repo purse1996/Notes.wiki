@@ -16,7 +16,7 @@ int main()
     Mat mat3 = (Mat_<double>(3, 3) << 0, 2, 4, 9, 1, 2, 4, 9, 0);
     // 4. 浅拷贝，共享指针
     Mat mat4 = mat3;
-    //5. 新建一个头指针，拷贝初始化
+    // 5. 新建一个头指针，拷贝初始化
     Mat mat5_1 = mat1.row(0).clone();
     Mat mat5_2;
     mat1.row(0).copyTo(mat5_2);
