@@ -52,6 +52,21 @@ int main()
         cout << (*itm)[0] << "..." << (*itm)[1] << "..." << (*itm)[2] << endl;
     }
     
+   /* mat矩阵存储 */
+   // 1. 存储到xml文件
+   FileStorage fs("test.xml", FileStorage::WRITE);
+   fs<<"vocabulary"<<mat1;
+
+   // 2. 存储到文本文件
+   ofstream fout("test.txt"); 
+   fout << mat1;
+   fout.close();
+   
+   // 3. 存储到CSV文件
+   ofstream file("test.csv");
+   file << format(mat1, Formatter::FMT_CSV);
+   file.close();
+
     return 0;
 }
 ```
