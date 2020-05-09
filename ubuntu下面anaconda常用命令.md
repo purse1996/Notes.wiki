@@ -14,6 +14,8 @@ source deactivate
 ```
 conda install ***
 conda install pytorch==1.1.0 torchvision==0.3.0 cudatoolkit=9.0 pytorch
+conda install pytorch==1.0.0 torchvision==0.2.1 cuda90 pytorch
+
 
 ```
 5. 列出当前所有的环境
