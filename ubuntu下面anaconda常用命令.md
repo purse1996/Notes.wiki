@@ -13,6 +13,8 @@ source deactivate
 4. 安装相关的包
 ```
 conda install ***
+conda install pytorch==1.1.0 torchvision==0.3.0 cudatoolkit=9.0 pytorch
+
 ```
 5. 列出当前所有的环境
 ```
