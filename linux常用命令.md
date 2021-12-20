@@ -1,5 +1,5 @@
 1. 查看当前目录下每个文件大小
-`du -h --max-depth=1 ./`
+**du -h --max-depth=1 ./**
 2. 按时间排序
 `ls -lt`
 `ls -ltr`
