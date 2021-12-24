@@ -17,5 +17,5 @@ $ ls -l | grep '^d' | wc -l
 ```
 4. 批量kill进程
 ```
-$ ps aux|grep server|grep -v grep | awk '{print $2}'|xargs kill -9
+$ ps aux|grep train|grep -v grep | awk '{print $2}'|xargs kill -9
 ```
